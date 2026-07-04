@@ -1,6 +1,8 @@
-# MotionSites-Like Website Resource Collection
+# MotionSites-Like Website Resource Collection (English)
 
 Updated: 2026-07-04
+
+Chinese version: [motion-sites-like-websites.zh-CN.md](motion-sites-like-websites.zh-CN.md)
 
 This collection gathers websites similar to [MotionSites](https://motionsites.ai/): AI/design prompt libraries, animated website inspiration galleries, hero/landing page references, motion UI component libraries, WebGL/background tools, and template marketplaces.
 
